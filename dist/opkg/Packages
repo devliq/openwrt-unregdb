@@ -3,7 +3,7 @@ Version: 9999.0001-r1
 Depends: libc
 Filename: wireless-regdb_9999.0001-r1_all.ipk
 Size: 1296
-SHA256sum: 71ecc22d477a45ccfde5e5d4b751eb39f452470557a7203387b22f527a32a269
+SHA256sum: 2512d8032a9031ec7bbcd01ed9c8a5f94b1ba6490cdac270e5af45539158c21e
 Section: firmware
 Architecture: all
 Maintainer: devliq <devliq@users.noreply.github.com>
